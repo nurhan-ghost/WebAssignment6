@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formula 1 JavaScript Assignment</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0b0b0b;
+      color: white;
+      margin: 20px;
+    }
+
+    h1 {
+      color: #e10600; 
+      text-align: center;
+    }
+
+    button {
+      background-color: #e10600;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      margin: 5px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background-color: #b80000;
+    }
+
+    #styleBox {
+      background-color: #222;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+    }
+
+    #colorBox {
+      width: 150px;
+      height: 150px;
+      background-color: silver;
+      margin: 10px;
+      text-align: center;
+      line-height: 150px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    ul {
+      list-style: square;
+    }
+
+    #todoList li.completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    input {
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+    }
+
+    .error {
+      color: #ff5050;
+      margin-top: 5px;
+    }
+
+    hr {
+      margin: 30px 0;
+      border-color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Formula 1 — JavaScript DOM & Events</h1>
+
+  <h2>Part 1. JavaScript Basics</h2>
+  <p>Open the console to see the output for Tasks 0–1.</p>
+
+  <hr>
+
+  <h2>Part 2. DOM Manipulation</h2>
+
+  <p id="raceResult">Who won the last race?</p>
+  <button id="showWinnerBtn">Show Winner</button>
+
+  <br><br>
+
+  <div id="styleBox">This is the Formula 1 Info Box.</div>
+  <button id="bgBtn">Change Background</button>
+  <button id="fontBtn">Change Font Size</button>
+
+  <br><br>
+
+  <h3>Driver List</h3>
+  <ul id="driverList">
+    <li>Max Verstappen</li>
+    <li>Charles Leclerc</li>
+  </ul>
+  <button id="addDriverBtn">Add Driver</button>
+  <button id="removeDriverBtn">Remove Driver</button>
+
+  <hr>
+
+  <h2>Part 3. Events</h2>
+
+  <div id="colorBox">Hover me!</div>
+
+  <h3>Favorite Driver:</h3>
+  <input type="text" id="driverInput" placeholder="Type your favorite driver">
+  <p id="displayDriver"></p>
+
+  <h3>Join F1 Fan Club (Form Validation)</h3>
+  <form id="fanForm">
+    <input type="text" id="name" placeholder="Name"><br><br>
+    <input type="email" id="email" placeholder="Email"><br><br>
+    <input type="text" id="team" placeholder="Favorite Team"><br><br>
+    <button type="submit">Join</button>
+    <p id="formError" class="error"></p>
+  </form>
+
+  <hr>
+
+  <h2>Part 4. Mini Project — F1 To-Do List</h2>
+  <input type="text" id="taskInput" placeholder="Add new pit stop task">
+  <button id="addTaskBtn">Add Task</button>
+  <ul id="todoList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
